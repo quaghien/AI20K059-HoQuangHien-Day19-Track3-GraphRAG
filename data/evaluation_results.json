@@ -1,0 +1,352 @@
+{
+  "results": [
+    {
+      "id": 1,
+      "question": "What did the company that Microsoft invested in develop?",
+      "graphrag": {
+        "answer": "Microsoft invested in OpenAI, and OpenAI developed GPT-4, Codex, Whisper, DALL-E, and ChatGPT.",
+        "entity": "Microsoft",
+        "paths_found": 56,
+        "tokens_used": 677,
+        "time_ms": 1395
+      },
+      "flat_rag": {
+        "answer": "The company Microsoft invested in was OpenAI, and the context says Microsoft partnered with OpenAI to integrate its models into Azure, Bing, and Office 365. It does not say what OpenAI developed.",
+        "chunks_retrieved": 3,
+        "tokens_used": 246,
+        "time_ms": 1716
+      }
+    },
+    {
+      "id": 2,
+      "question": "What did the company that Amazon invested in develop?",
+      "graphrag": {
+        "answer": "Amazon invested in **Anthropic**, and Anthropic developed **Claude**.",
+        "entity": "Amazon",
+        "paths_found": 26,
+        "tokens_used": 366,
+        "time_ms": 971
+      },
+      "flat_rag": {
+        "answer": "Amazon invested in Anthropic, and Anthropic developed Claude.",
+        "chunks_retrieved": 3,
+        "tokens_used": 217,
+        "time_ms": 1457
+      }
+    },
+    {
+      "id": 3,
+      "question": "What did the company that Google acquired develop?",
+      "graphrag": {
+        "answer": "Google acquired **DeepMind**, and DeepMind developed **AlphaFold, AlphaGo, and Gemini**.",
+        "entity": "Google",
+        "paths_found": 58,
+        "tokens_used": 625,
+        "time_ms": 2629
+      },
+      "flat_rag": {
+        "answer": "The company Google acquired, DeepMind, developed **AlphaGo**, **AlphaFold**, and contributed core research to **Gemini**.",
+        "chunks_retrieved": 3,
+        "tokens_used": 237,
+        "time_ms": 1533
+      }
+    },
+    {
+      "id": 4,
+      "question": "Who founded the company that developed ChatGPT?",
+      "graphrag": {
+        "answer": "The context says ChatGPT was developed by OpenAI, and OpenAI was founded by Sam Altman, Elon Musk, Ilya Sutskever, Greg Brockman, and Google Brain.",
+        "entity": "ChatGPT",
+        "paths_found": 24,
+        "tokens_used": 429,
+        "time_ms": 1134
+      },
+      "flat_rag": {
+        "answer": "OpenAI developed ChatGPT, and OpenAI was co-founded by Elon Musk in 2015.",
+        "chunks_retrieved": 3,
+        "tokens_used": 237,
+        "time_ms": 1297
+      }
+    },
+    {
+      "id": 5,
+      "question": "Who founded the company that developed Grok?",
+      "graphrag": {
+        "answer": "The company that developed Grok was founded by **Elon Musk**.",
+        "entity": "Grok",
+        "paths_found": 4,
+        "tokens_used": 130,
+        "time_ms": 1036
+      },
+      "flat_rag": {
+        "answer": "The company that developed Grok, xAI, was founded by **Elon Musk**.",
+        "chunks_retrieved": 3,
+        "tokens_used": 235,
+        "time_ms": -1348
+      }
+    },
+    {
+      "id": 6,
+      "question": "Who founded the company that developed Claude?",
+      "graphrag": {
+        "answer": "The company that developed Claude was founded by Dario Amodei, Daniela Amodei, OpenAI Colleagues, and Google Brain.",
+        "entity": "Claude",
+        "paths_found": 10,
+        "tokens_used": 199,
+        "time_ms": 1142
+      },
+      "flat_rag": {
+        "answer": "Claude was developed by Anthropic, which was founded by Dario Amodei, Daniela Amodei, and several colleagues previously employed by OpenAI.",
+        "chunks_retrieved": 3,
+        "tokens_used": 249,
+        "time_ms": 1881
+      }
+    },
+    {
+      "id": 7,
+      "question": "Where is the company that developed AlphaGo located?",
+      "graphrag": {
+        "answer": "The company that developed AlphaGo is located in **London**.",
+        "entity": "AlphaGo",
+        "paths_found": 14,
+        "tokens_used": 230,
+        "time_ms": 1085
+      },
+      "flat_rag": {
+        "answer": "The company that developed AlphaGo is DeepMind, and it is located in London.",
+        "chunks_retrieved": 3,
+        "tokens_used": 228,
+        "time_ms": 1713
+      }
+    },
+    {
+      "id": 8,
+      "question": "What are all the products developed by the company that Microsoft invested in?",
+      "graphrag": {
+        "answer": "The context indicates Microsoft invested in OpenAI. The products developed by OpenAI mentioned here are:\n\n- GPT-4\n- Codex\n- Whisper\n- DALL-E\n- ChatGPT",
+        "entity": "Microsoft",
+        "paths_found": 56,
+        "tokens_used": 693,
+        "time_ms": 1462
+      },
+      "flat_rag": {
+        "answer": "The company Microsoft invested in is OpenAI. According to the context, OpenAI developed these products:\n\n- ChatGPT\n- GPT-4\n- DALL-E\n- Whisper\n- Codex",
+        "chunks_retrieved": 3,
+        "tokens_used": 248,
+        "time_ms": 1634
+      }
+    },
+    {
+      "id": 9,
+      "question": "Who are all the founders of the company that developed GPT-4?",
+      "graphrag": {
+        "answer": "The context says GPT-4 was developed by **OpenAI**, and lists these founders of that company:\n\n- **Sam Altman**\n- **Elon Musk**\n- **Ilya Sutskever**\n- **Greg Brockman**\n- **Google Brain**\n\nIf you want, I can also separate which of these are actual OpenAI founders versus other listed relations in the context.",
+        "entity": "GPT-4",
+        "paths_found": 24,
+        "tokens_used": 499,
+        "time_ms": 1221
+      },
+      "flat_rag": {
+        "answer": "The company that developed GPT-4 is OpenAI. Its founders are **Sam Altman, Greg Brockman, Ilya Sutskever, and Elon Musk**.",
+        "chunks_retrieved": 3,
+        "tokens_used": 255,
+        "time_ms": 1666
+      }
+    },
+    {
+      "id": 10,
+      "question": "What are all the products developed by the company that Amazon invested in?",
+      "graphrag": {
+        "answer": "Amazon invested in **Anthropic**. The context shows Anthropic developed **Claude**.",
+        "entity": "Amazon",
+        "paths_found": 26,
+        "tokens_used": 373,
+        "time_ms": 1278
+      },
+      "flat_rag": {
+        "answer": "Amazon invested in **Anthropic**, and the context says Anthropic developed **Claude**.",
+        "chunks_retrieved": 3,
+        "tokens_used": 229,
+        "time_ms": 1734
+      }
+    },
+    {
+      "id": 11,
+      "question": "What are all the products developed by Meta?",
+      "graphrag": {
+        "answer": "Meta developed: Facebook, Instagram, WhatsApp, LLaMA, and PyTorch.",
+        "entity": "Meta",
+        "paths_found": 14,
+        "tokens_used": 234,
+        "time_ms": 1036
+      },
+      "flat_rag": {
+        "answer": "According to the context, Meta developed:\n\n- Facebook\n- Instagram\n- WhatsApp\n- the open-source LLaMA language model series\n- PyTorch",
+        "chunks_retrieved": 3,
+        "tokens_used": 244,
+        "time_ms": 1397
+      }
+    },
+    {
+      "id": 12,
+      "question": "Who are all the founders of the company that developed AlphaFold?",
+      "graphrag": {
+        "answer": "The founders of the company that developed AlphaFold are **Demis Hassabis, Shane Legg, and Mustafa Suleyman**.",
+        "entity": "AlphaFold",
+        "paths_found": 14,
+        "tokens_used": 246,
+        "time_ms": 1030
+      },
+      "flat_rag": {
+        "answer": "The company that developed AlphaFold is DeepMind. Its founders are **Demis Hassabis, Shane Legg, and Mustafa Suleyman**.",
+        "chunks_retrieved": 3,
+        "tokens_used": 243,
+        "time_ms": 1730
+      }
+    },
+    {
+      "id": 13,
+      "question": "Where did the person who co-founded DeepMind and is now its CEO previously work?",
+      "graphrag": {
+        "answer": "The context does not clearly identify the CEO of DeepMind or state where that person previously worked.",
+        "entity": "DeepMind",
+        "paths_found": 55,
+        "tokens_used": 560,
+        "time_ms": 914
+      },
+      "flat_rag": {
+        "answer": "The person is Demis Hassabis, and he previously worked as a **game designer and neuroscientist**.",
+        "chunks_retrieved": 3,
+        "tokens_used": 227,
+        "time_ms": 1841
+      }
+    },
+    {
+      "id": 14,
+      "question": "Who is the CEO of the company that acquired DeepMind?",
+      "graphrag": {
+        "answer": "The context says DeepMind was acquired by Google, and Sundar Pichai is listed as the CEO of the acquiring company.",
+        "entity": "DeepMind",
+        "paths_found": 55,
+        "tokens_used": 556,
+        "time_ms": 1079
+      },
+      "flat_rag": {
+        "answer": "The context says DeepMind was acquired by Google, and Demis Hassabis serves as CEO of Google DeepMind. It does not say who the CEO of Google is. So the answer is not contained in the provided context.",
+        "chunks_retrieved": 3,
+        "tokens_used": 244,
+        "time_ms": 1715
+      }
+    },
+    {
+      "id": 15,
+      "question": "What company did the person who was employed by Google Brain co-found?",
+      "graphrag": {
+        "answer": "The context is not enough to determine that clearly. It shows **Ilya Sutskever** was employed by Google Brain, but it does not explicitly state which company he co-founded.",
+        "entity": "Google",
+        "paths_found": 58,
+        "tokens_used": 641,
+        "time_ms": 1487
+      },
+      "flat_rag": {
+        "answer": "The person employed by Google Brain, Ilya Sutskever, co-founded **OpenAI**.",
+        "chunks_retrieved": 3,
+        "tokens_used": 240,
+        "time_ms": 1289
+      }
+    },
+    {
+      "id": 16,
+      "question": "Where did the founder of Anthropic previously work before starting Anthropic?",
+      "graphrag": {
+        "answer": "The context says Anthropic was founded by Dario Amodei, Daniela Amodei, OpenAI colleagues, Google Brain, and others, but it only explicitly states that one founder, Ilya Sutskever, was employed by OpenAI. It does not clearly say where the founder of Anthropic previously worked before starting Anthropic.",
+        "entity": "Anthropic",
+        "paths_found": 42,
+        "tokens_used": 605,
+        "time_ms": 1280
+      },
+      "flat_rag": {
+        "answer": "The founders of Anthropic previously worked at **OpenAI** before starting Anthropic.",
+        "chunks_retrieved": 3,
+        "tokens_used": 229,
+        "time_ms": 1380
+      }
+    },
+    {
+      "id": 17,
+      "question": "Who founded the company where Andrej Karpathy developed Autopilot?",
+      "graphrag": {
+        "answer": "Andrej Karpathy developed Autopilot at Tesla. The founders listed for Tesla are **Martin Eberhard** and **Marc Tarpenning**.",
+        "entity": "Andrej Karpathy",
+        "paths_found": 34,
+        "tokens_used": 655,
+        "time_ms": 1217
+      },
+      "flat_rag": {
+        "answer": "Andrej Karpathy developed Autopilot at Tesla, which was founded by **Martin Eberhard and Marc Tarpenning**.",
+        "chunks_retrieved": 3,
+        "tokens_used": 251,
+        "time_ms": -1234
+      }
+    },
+    {
+      "id": 18,
+      "question": "What did the company located in Santa Clara develop?",
+      "graphrag": {
+        "answer": "No relevant information found in the knowledge graph.",
+        "entity": "",
+        "paths_found": 0,
+        "tokens_used": 0,
+        "time_ms": 0
+      },
+      "flat_rag": {
+        "answer": "The company located in Santa Clara is NVIDIA, and it developed the H100 and A100 GPUs.",
+        "chunks_retrieved": 3,
+        "tokens_used": 238,
+        "time_ms": 1626
+      }
+    },
+    {
+      "id": 19,
+      "question": "What did the company founded by Jensen Huang develop?",
+      "graphrag": {
+        "answer": "The company founded by Jensen Huang developed **H100** and **A100**.",
+        "entity": "Jensen Huang",
+        "paths_found": 16,
+        "tokens_used": 320,
+        "time_ms": 1203
+      },
+      "flat_rag": {
+        "answer": "The company founded by Jensen Huang, NVIDIA, developed the H100 and A100 GPUs.",
+        "chunks_retrieved": 3,
+        "tokens_used": 247,
+        "time_ms": 1808
+      }
+    },
+    {
+      "id": 20,
+      "question": "Who invested in the company that developed Claude?",
+      "graphrag": {
+        "answer": "Amazon invested in the company that developed Claude.",
+        "entity": "Claude",
+        "paths_found": 10,
+        "tokens_used": 180,
+        "time_ms": 968
+      },
+      "flat_rag": {
+        "answer": "Amazon invested in Anthropic, the company that developed Claude.",
+        "chunks_retrieved": 3,
+        "tokens_used": 231,
+        "time_ms": 1389
+      }
+    }
+  ],
+  "summary": {
+    "graphrag_total_tokens": 8218,
+    "flat_rag_total_tokens": 4775,
+    "graphrag_total_time_ms": 23567,
+    "flat_rag_total_time_ms": 26224,
+    "graphrag_estimated_cost_usd": 0.015409,
+    "flat_rag_estimated_cost_usd": 0.008953
+  }
+}

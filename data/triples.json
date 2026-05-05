@@ -1,0 +1,592 @@
+[
+  {
+    "subject": "OpenAI",
+    "relation": "FOUNDED_IN",
+    "object": "2015"
+  },
+  {
+    "subject": "OpenAI",
+    "relation": "FOUNDED_BY",
+    "object": "Sam Altman"
+  },
+  {
+    "subject": "OpenAI",
+    "relation": "FOUNDED_BY",
+    "object": "Greg Brockman"
+  },
+  {
+    "subject": "OpenAI",
+    "relation": "FOUNDED_BY",
+    "object": "Ilya Sutskever"
+  },
+  {
+    "subject": "OpenAI",
+    "relation": "FOUNDED_BY",
+    "object": "Elon Musk"
+  },
+  {
+    "subject": "OpenAI",
+    "relation": "LOCATED_IN",
+    "object": "San Francisco"
+  },
+  {
+    "subject": "OpenAI",
+    "relation": "INVESTED_IN",
+    "object": "Peter Thiel"
+  },
+  {
+    "subject": "OpenAI",
+    "relation": "INVESTED_IN",
+    "object": "Reid Hoffman"
+  },
+  {
+    "subject": "Sam Altman",
+    "relation": "CEO_OF",
+    "object": "OpenAI"
+  },
+  {
+    "subject": "Sam Altman",
+    "relation": "EMPLOYED_BY",
+    "object": "Y Combinator"
+  },
+  {
+    "subject": "Sam Altman",
+    "relation": "EMPLOYED_BY",
+    "object": "Google"
+  },
+  {
+    "subject": "Microsoft",
+    "relation": "INVESTED_IN",
+    "object": "OpenAI"
+  },
+  {
+    "subject": "Microsoft",
+    "relation": "PARTNERED_WITH",
+    "object": "OpenAI"
+  },
+  {
+    "subject": "Microsoft",
+    "relation": "LOCATED_IN",
+    "object": "Redmond"
+  },
+  {
+    "subject": "Microsoft",
+    "relation": "FOUNDED_BY",
+    "object": "Bill Gates"
+  },
+  {
+    "subject": "Microsoft",
+    "relation": "FOUNDED_BY",
+    "object": "Paul Allen"
+  },
+  {
+    "subject": "Microsoft",
+    "relation": "FOUNDED_IN",
+    "object": "1975"
+  },
+  {
+    "subject": "OpenAI",
+    "relation": "DEVELOPED",
+    "object": "ChatGPT"
+  },
+  {
+    "subject": "OpenAI",
+    "relation": "DEVELOPED",
+    "object": "GPT-4"
+  },
+  {
+    "subject": "OpenAI",
+    "relation": "DEVELOPED",
+    "object": "DALL-E"
+  },
+  {
+    "subject": "OpenAI",
+    "relation": "DEVELOPED",
+    "object": "Whisper"
+  },
+  {
+    "subject": "OpenAI",
+    "relation": "DEVELOPED",
+    "object": "Codex"
+  },
+  {
+    "subject": "Ilya Sutskever",
+    "relation": "EMPLOYED_BY",
+    "object": "Google Brain"
+  },
+  {
+    "subject": "Ilya Sutskever",
+    "relation": "FOUNDED_BY",
+    "object": "OpenAI"
+  },
+  {
+    "subject": "Ilya Sutskever",
+    "relation": "EMPLOYED_BY",
+    "object": "Google Brain"
+  },
+  {
+    "subject": "Ilya Sutskever",
+    "relation": "FOUNDED_BY",
+    "object": "Safe Superintelligence"
+  },
+  {
+    "subject": "Google",
+    "relation": "FOUNDED_BY",
+    "object": "Larry Page"
+  },
+  {
+    "subject": "Google",
+    "relation": "FOUNDED_BY",
+    "object": "Sergey Brin"
+  },
+  {
+    "subject": "Google",
+    "relation": "FOUNDED_IN",
+    "object": "1998"
+  },
+  {
+    "subject": "Google",
+    "relation": "LOCATED_IN",
+    "object": "Mountain View"
+  },
+  {
+    "subject": "Google",
+    "relation": "ACQUIRED",
+    "object": "DeepMind"
+  },
+  {
+    "subject": "DeepMind",
+    "relation": "FOUNDED_IN",
+    "object": "2014"
+  },
+  {
+    "subject": "Sundar Pichai",
+    "relation": "CEO_OF",
+    "object": "Google"
+  },
+  {
+    "subject": "DeepMind",
+    "relation": "FOUNDED_BY",
+    "object": "Demis Hassabis"
+  },
+  {
+    "subject": "DeepMind",
+    "relation": "FOUNDED_BY",
+    "object": "Shane Legg"
+  },
+  {
+    "subject": "DeepMind",
+    "relation": "FOUNDED_BY",
+    "object": "Mustafa Suleyman"
+  },
+  {
+    "subject": "DeepMind",
+    "relation": "FOUNDED_IN",
+    "object": "2010"
+  },
+  {
+    "subject": "DeepMind",
+    "relation": "LOCATED_IN",
+    "object": "London"
+  },
+  {
+    "subject": "DeepMind",
+    "relation": "ACQUIRED",
+    "object": "Google"
+  },
+  {
+    "subject": "DeepMind",
+    "relation": "DEVELOPED",
+    "object": "AlphaGo"
+  },
+  {
+    "subject": "DeepMind",
+    "relation": "DEVELOPED",
+    "object": "AlphaFold"
+  },
+  {
+    "subject": "DeepMind",
+    "relation": "DEVELOPED",
+    "object": "Gemini"
+  },
+  {
+    "subject": "Demis Hassabis",
+    "relation": "EMPLOYED_BY",
+    "object": "Google"
+  },
+  {
+    "subject": "DeepMind",
+    "relation": "ACQUIRED",
+    "object": "Google"
+  },
+  {
+    "subject": "Demis Hassabis",
+    "relation": "FOUNDED_BY",
+    "object": "DeepMind"
+  },
+  {
+    "subject": "Demis Hassabis",
+    "relation": "CEO_OF",
+    "object": "Google DeepMind"
+  },
+  {
+    "subject": "Mustafa Suleyman",
+    "relation": "FOUNDED_BY",
+    "object": "DeepMind"
+  },
+  {
+    "subject": "DeepMind",
+    "relation": "FOUNDED_BY",
+    "object": "Demis Hassabis"
+  },
+  {
+    "subject": "Mustafa Suleyman",
+    "relation": "FOUNDED_BY",
+    "object": "Inflection AI"
+  },
+  {
+    "subject": "Mustafa Suleyman",
+    "relation": "EMPLOYED_BY",
+    "object": "Microsoft"
+  },
+  {
+    "subject": "Anthropic",
+    "relation": "FOUNDED_BY",
+    "object": "Dario Amodei"
+  },
+  {
+    "subject": "Anthropic",
+    "relation": "FOUNDED_BY",
+    "object": "Daniela Amodei"
+  },
+  {
+    "subject": "Anthropic",
+    "relation": "FOUNDED_BY",
+    "object": "OpenAI Colleagues"
+  },
+  {
+    "subject": "OpenAI Colleagues",
+    "relation": "EMPLOYED_BY",
+    "object": "OpenAI"
+  },
+  {
+    "subject": "Anthropic",
+    "relation": "LOCATED_IN",
+    "object": "San Francisco"
+  },
+  {
+    "subject": "Anthropic",
+    "relation": "DEVELOPED",
+    "object": "Claude"
+  },
+  {
+    "subject": "Amazon",
+    "relation": "INVESTED_IN",
+    "object": "Anthropic"
+  },
+  {
+    "subject": "Dario Amodei",
+    "relation": "EMPLOYED_BY",
+    "object": "OpenAI"
+  },
+  {
+    "subject": "Daniela Amodei",
+    "relation": "EMPLOYED_BY",
+    "object": "OpenAI"
+  },
+  {
+    "subject": "Dario Amodei",
+    "relation": "FOUNDED_BY",
+    "object": "Anthropic"
+  },
+  {
+    "subject": "Daniela Amodei",
+    "relation": "FOUNDED_BY",
+    "object": "Anthropic"
+  },
+  {
+    "subject": "OpenAI",
+    "relation": "FOUNDED_BY",
+    "object": "Greg Brockman"
+  },
+  {
+    "subject": "Greg Brockman",
+    "relation": "EMPLOYED_BY",
+    "object": "Stripe"
+  },
+  {
+    "subject": "Greg Brockman",
+    "relation": "EMPLOYED_BY",
+    "object": "OpenAI"
+  },
+  {
+    "subject": "Andrej Karpathy",
+    "relation": "EMPLOYED_BY",
+    "object": "OpenAI"
+  },
+  {
+    "subject": "Andrej Karpathy",
+    "relation": "EMPLOYED_BY",
+    "object": "Tesla"
+  },
+  {
+    "subject": "Andrej Karpathy",
+    "relation": "DEVELOPED",
+    "object": "Autopilot"
+  },
+  {
+    "subject": "Andrej Karpathy",
+    "relation": "EMPLOYED_BY",
+    "object": "OpenAI"
+  },
+  {
+    "subject": "Tesla",
+    "relation": "FOUNDED_BY",
+    "object": "Martin Eberhard"
+  },
+  {
+    "subject": "Tesla",
+    "relation": "FOUNDED_BY",
+    "object": "Marc Tarpenning"
+  },
+  {
+    "subject": "Tesla",
+    "relation": "FOUNDED_IN",
+    "object": "2003"
+  },
+  {
+    "subject": "Elon Musk",
+    "relation": "CEO_OF",
+    "object": "Tesla"
+  },
+  {
+    "subject": "Tesla",
+    "relation": "DEVELOPED",
+    "object": "Autopilot"
+  },
+  {
+    "subject": "Tesla",
+    "relation": "DEVELOPED",
+    "object": "Dojo supercomputer"
+  },
+  {
+    "subject": "Tesla",
+    "relation": "COMPETED_WITH",
+    "object": "Waymo"
+  },
+  {
+    "subject": "NVIDIA",
+    "relation": "FOUNDED_BY",
+    "object": "Jensen Huang"
+  },
+  {
+    "subject": "NVIDIA",
+    "relation": "FOUNDED_BY",
+    "object": "Chris Malachowsky"
+  },
+  {
+    "subject": "NVIDIA",
+    "relation": "FOUNDED_BY",
+    "object": "Curtis Priem"
+  },
+  {
+    "subject": "NVIDIA",
+    "relation": "FOUNDED_IN",
+    "object": "1993"
+  },
+  {
+    "subject": "NVIDIA",
+    "relation": "LOCATED_IN",
+    "object": "Santa Clara"
+  },
+  {
+    "subject": "NVIDIA",
+    "relation": "DEVELOPED",
+    "object": "H100"
+  },
+  {
+    "subject": "NVIDIA",
+    "relation": "DEVELOPED",
+    "object": "A100"
+  },
+  {
+    "subject": "Jensen Huang",
+    "relation": "CEO_OF",
+    "object": "NVIDIA"
+  },
+  {
+    "subject": "Lisa Su",
+    "relation": "CEO_OF",
+    "object": "AMD"
+  },
+  {
+    "subject": "Amazon",
+    "relation": "FOUNDED_BY",
+    "object": "Jeff Bezos"
+  },
+  {
+    "subject": "Amazon",
+    "relation": "FOUNDED_IN",
+    "object": "1994"
+  },
+  {
+    "subject": "Amazon",
+    "relation": "LOCATED_IN",
+    "object": "Seattle"
+  },
+  {
+    "subject": "Amazon",
+    "relation": "DEVELOPED",
+    "object": "AWS"
+  },
+  {
+    "subject": "Amazon",
+    "relation": "DEVELOPED",
+    "object": "Alexa"
+  },
+  {
+    "subject": "Amazon",
+    "relation": "DEVELOPED",
+    "object": "Amazon SageMaker"
+  },
+  {
+    "subject": "Amazon",
+    "relation": "INVESTED_IN",
+    "object": "Anthropic"
+  },
+  {
+    "subject": "Amazon",
+    "relation": "PARTNERED_WITH",
+    "object": "Anthropic"
+  },
+  {
+    "subject": "Meta",
+    "relation": "FOUNDED_BY",
+    "object": "Mark Zuckerberg"
+  },
+  {
+    "subject": "Meta",
+    "relation": "FOUNDED_IN",
+    "object": "2004"
+  },
+  {
+    "subject": "Mark Zuckerberg",
+    "relation": "CEO_OF",
+    "object": "Meta"
+  },
+  {
+    "subject": "Meta",
+    "relation": "DEVELOPED",
+    "object": "Facebook"
+  },
+  {
+    "subject": "Meta",
+    "relation": "DEVELOPED",
+    "object": "Instagram"
+  },
+  {
+    "subject": "Meta",
+    "relation": "DEVELOPED",
+    "object": "WhatsApp"
+  },
+  {
+    "subject": "Meta",
+    "relation": "DEVELOPED",
+    "object": "LLaMA"
+  },
+  {
+    "subject": "Meta",
+    "relation": "DEVELOPED",
+    "object": "PyTorch"
+  },
+  {
+    "subject": "PyTorch",
+    "relation": "COMPETED_WITH",
+    "object": "Google TensorFlow"
+  },
+  {
+    "subject": "Yann LeCun",
+    "relation": "EMPLOYED_BY",
+    "object": "Meta"
+  },
+  {
+    "subject": "Yann LeCun",
+    "relation": "EMPLOYED_BY",
+    "object": "AT&T Bell Labs"
+  },
+  {
+    "subject": "Yann LeCun",
+    "relation": "EMPLOYED_BY",
+    "object": "NYU"
+  },
+  {
+    "subject": "xAI",
+    "relation": "FOUNDED_BY",
+    "object": "Elon Musk"
+  },
+  {
+    "subject": "xAI",
+    "relation": "FOUNDED_IN",
+    "object": "2023"
+  },
+  {
+    "subject": "xAI",
+    "relation": "LOCATED_IN",
+    "object": "San Francisco"
+  },
+  {
+    "subject": "xAI",
+    "relation": "DEVELOPED",
+    "object": "Grok"
+  },
+  {
+    "subject": "Elon Musk",
+    "relation": "FOUNDED_BY",
+    "object": "OpenAI"
+  },
+  {
+    "subject": "OpenAI",
+    "relation": "FOUNDED_IN",
+    "object": "2015"
+  },
+  {
+    "subject": "Google",
+    "relation": "DEVELOPED",
+    "object": "Google Brain"
+  },
+  {
+    "subject": "Google Brain",
+    "relation": "FOUNDED_BY",
+    "object": "Google"
+  },
+  {
+    "subject": "Google Brain",
+    "relation": "FOUNDED_IN",
+    "object": "2023"
+  },
+  {
+    "subject": "Google Brain",
+    "relation": "FOUNDED_BY",
+    "object": "OpenAI"
+  },
+  {
+    "subject": "Google Brain",
+    "relation": "FOUNDED_BY",
+    "object": "Anthropic"
+  },
+  {
+    "subject": "Google Brain",
+    "relation": "FOUNDED_BY",
+    "object": "Cohere"
+  },
+  {
+    "subject": "Google Brain",
+    "relation": "PARTNERED_WITH",
+    "object": "DeepMind"
+  },
+  {
+    "subject": "Google DeepMind",
+    "relation": "FOUNDED_BY",
+    "object": "Demis Hassabis"
+  }
+]

@@ -1,0 +1,39 @@
+OpenAI was founded in 2015 by Sam Altman, Greg Brockman, Ilya Sutskever, and Elon Musk. The company is located in San Francisco and focuses on artificial intelligence safety research. OpenAI received early funding from Peter Thiel and Reid Hoffman.
+
+Sam Altman serves as CEO of OpenAI. Before joining OpenAI, Sam Altman was employed by Y Combinator as its president. Sam Altman was also employed by Google briefly as an intern early in his career.
+
+Microsoft invested over thirteen billion dollars in OpenAI starting in 2019. Microsoft partnered with OpenAI to integrate its models into Azure, Bing, and Office 365. Microsoft is located in Redmond and was founded by Bill Gates and Paul Allen in 1975.
+
+OpenAI developed ChatGPT, GPT-4, DALL-E, Whisper, and Codex. ChatGPT was released in November 2022 and reached one hundred million users in two months. GPT-4 became the foundation model for Microsoft Copilot.
+
+Ilya Sutskever was employed by Google Brain before co-founding OpenAI. At Google Brain, Ilya Sutskever worked alongside Geoffrey Hinton on deep learning research. Ilya Sutskever later co-founded Safe Superintelligence after departing OpenAI.
+
+Google was founded by Larry Page and Sergey Brin in 1998 and is located in Mountain View. Google acquired DeepMind in 2014. Sundar Pichai serves as CEO of Google and oversees all AI product strategy including Gemini.
+
+DeepMind was founded by Demis Hassabis, Shane Legg, and Mustafa Suleyman in 2010. DeepMind is located in London. After being acquired by Google, DeepMind developed AlphaGo, AlphaFold, and contributed core research to Gemini.
+
+Demis Hassabis was employed by Google after DeepMind was acquired. Demis Hassabis co-founded DeepMind after previously working as a game designer and neuroscientist. Demis Hassabis serves as CEO of Google DeepMind.
+
+Mustafa Suleyman co-founded DeepMind with Demis Hassabis. Mustafa Suleyman later founded Inflection AI after leaving DeepMind. Mustafa Suleyman was then hired by Microsoft as CEO of Microsoft AI division.
+
+Anthropic was founded by Dario Amodei, Daniela Amodei, and several colleagues who were previously employed by OpenAI. Anthropic is located in San Francisco and developed Claude. Amazon invested four billion dollars in Anthropic in 2023.
+
+Dario Amodei served as VP of Research at OpenAI before co-founding Anthropic. Daniela Amodei served as VP of Operations at OpenAI before co-founding Anthropic. Both Amodei siblings were employed by OpenAI before starting Anthropic.
+
+Greg Brockman co-founded OpenAI and served as its President. Greg Brockman was previously employed by Stripe as CTO before joining OpenAI. Greg Brockman took a leave of absence from OpenAI in 2024.
+
+Andrej Karpathy was employed by OpenAI as a founding member and research scientist. Andrej Karpathy later joined Tesla as Director of AI, where he led Autopilot development. Andrej Karpathy returned to OpenAI briefly before founding his own AI education company.
+
+Tesla was founded by Martin Eberhard and Marc Tarpenning in 2003. Elon Musk joined Tesla as chairman and CEO. Tesla developed Autopilot and the Dojo supercomputer for AI training. Tesla competed with Waymo in the autonomous vehicle space.
+
+NVIDIA was founded by Jensen Huang, Chris Malachowsky, and Curtis Priem in 1993 and is located in Santa Clara. NVIDIA developed the H100 and A100 GPUs that power most large language model training. Jensen Huang serves as CEO of NVIDIA and is a cousin of Lisa Su who serves as CEO of AMD.
+
+Amazon was founded by Jeff Bezos in 1994 and is located in Seattle. Amazon developed AWS, Alexa, and Amazon SageMaker. Amazon invested in Anthropic and partnered with Anthropic to deploy Claude on AWS Bedrock.
+
+Meta was founded by Mark Zuckerberg in 2004. Mark Zuckerberg serves as CEO of Meta. Meta developed Facebook, Instagram, WhatsApp, and the open-source LLaMA language model series. Meta developed PyTorch, the machine learning framework that competed with Google TensorFlow.
+
+Yann LeCun serves as Chief AI Scientist at Meta. Yann LeCun was previously employed by AT&T Bell Labs and then became a professor at NYU before joining Meta. Yann LeCun is known for pioneering convolutional neural networks.
+
+xAI was founded by Elon Musk in 2023 and is located in San Francisco. xAI developed Grok, a large language model integrated into the X social media platform. Elon Musk co-founded OpenAI in 2015 but departed from its board in 2018 due to conflicts over control.
+
+Google developed Google Brain as its internal AI research division. Many Google Brain researchers later left to found AI companies including OpenAI, Anthropic, and Cohere. Google Brain merged with DeepMind in 2023 to form Google DeepMind under Demis Hassabis.
